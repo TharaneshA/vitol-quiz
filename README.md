@@ -1,5 +1,5 @@
-# VITOL - Video to Quiz Learning Platform
-utomates the process of transcribing educational videos, intelligently identifying key topics, and generating dynamic, context-aware quizzes. This ensures that learners can engage with video material more effectively, reinforcing their understanding through timely and relevant assessments. Our goal is to enhance the learning journey by making video content more interactive and knowledge retention more efficient.
+# VITOL - QUIZ AUTOMATION
+Automating the process of transcribing educational videos, identifying key topics, and generating dynamic, context-aware quizzes. This ensures that learners can engage with video material more effectively, reinforcing their understanding through timely and relevant assessments.
 
 ## Features
 - **Video Transcription**: Uploads local video files to Gemini for accurate, topic-wise transcription with timestamps.
@@ -15,8 +15,8 @@ utomates the process of transcribing educational videos, intelligently identifyi
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone <repository_url>
-   cd vitol
+   git clone TharaneshA/vitol-quiz
+   cd vitol-quiz
    ```
 2. Create a virtual environment and activate it:
    ```bash
