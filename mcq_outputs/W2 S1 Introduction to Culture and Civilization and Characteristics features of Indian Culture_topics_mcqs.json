@@ -1,0 +1,682 @@
+[
+  {
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "mcqs": [
+      {
+        "source": "current",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "What is one of the topics discussed in the current video about culture?",
+        "options": [
+          "Comparison between traditional knowledge and western knowledge",
+          "Elements of culture",
+          "Significance of indigenous knowledge",
+          "Definition of traditional knowledge"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "Culture is defined as the patterns of _____ and _____ of people.",
+        "options": [
+          "wealth, power",
+          "thought, behavior",
+          "work, leisure",
+          "growth, development"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "Which of the following is an example of what culture includes?",
+        "options": [
+          "Economic indicators",
+          "Geographical boundaries",
+          "Rules of conduct",
+          "Technological advancements"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "How are cultural elements passed from one generation to another?",
+        "options": [
+          "Through genetic inheritance only",
+          "By formal and informal social processes",
+          "Exclusively through written documents",
+          "Only by government decrees"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "What is considered an expression of culture?",
+        "options": [
+          "Individual physical strength",
+          "The language you speak",
+          "Personal financial status",
+          "Random occurrences"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "Culture is described as the soul of the _____.",
+        "options": [
+          "individual",
+          "corporation",
+          "nation",
+          "ecosystem"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "Based on the previous video, which concept was discussed in relation to Western knowledge?",
+        "options": [
+          "Urban planning",
+          "Traditional knowledge",
+          "Modern science experiments",
+          "Global trade agreements"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "The previous video also included a discussion on the significance of which type of knowledge?",
+        "options": [
+          "Academic knowledge",
+          "Indigenous knowledge",
+          "Business knowledge",
+          "Technological knowledge"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "Which of the following was a topic from the previous video?",
+        "options": [
+          "The history of modern art",
+          "The definition of traditional knowledge",
+          "Advanced physics theories",
+          "Contemporary economic models"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 0.0,
+        "end_time": 0.0,
+        "question": "The current discussion on culture follows a previous video that focused on concepts related to:",
+        "options": [
+          "Cultural preservation laws",
+          "Knowledge systems",
+          "Global political structures",
+          "Biological diversity"
+        ],
+        "correct_option": 1
+      }
+    ]
+  },
+  {
+    "start_time": 103.96,
+    "end_time": 0.0,
+    "mcqs": [
+      {
+        "source": "current",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "The English word 'culture' is derived from which Latin term?",
+        "options": [
+          "Cultus",
+          "Colere",
+          "Cultivar",
+          "Culturae"
+        ],
+        "correct_option": 0
+      },
+      {
+        "source": "current",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "What does the Latin term 'cult' or 'cultus' mean?",
+        "options": [
+          "Building or constructing",
+          "Tilling or cultivating or refining and worship",
+          "Creating or inventing",
+          "Learning or educating"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "According to Edward Taylor, culture is described as a complex whole which includes all of the following EXCEPT:",
+        "options": [
+          "Knowledge and beliefs",
+          "Art and law",
+          "Custom and morals",
+          "Innate biological instincts"
+        ],
+        "correct_option": 3
+      },
+      {
+        "source": "current",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "What are the two distinctive components of culture mentioned in the text?",
+        "options": [
+          "Intellectual and physical culture",
+          "Formal and informal culture",
+          "Material and non-material culture",
+          "Traditional and modern culture"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "Which of the following would be considered part of material culture?",
+        "options": [
+          "Values and myths",
+          "Beliefs and ideals",
+          "Dress and household items",
+          "Rituals and art forms"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "Non-material culture refers to:",
+        "options": [
+          "Physical objects and architecture",
+          "Modes of production and trade",
+          "Ideas, ideals, beliefs, and thought",
+          "Dress, food, and instruments"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "Culture refers to the patterns of thought and behavior of people and includes:",
+        "options": [
+          "Only economic systems",
+          "Values, morals, beliefs, and rules of conduct",
+          "Solely individual achievements",
+          "Primarily genetic predispositions"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "How are cultural patterns passed from one generation to another?",
+        "options": [
+          "Exclusively through genetic inheritance",
+          "Through formal and informal social processes",
+          "Only via written historical records",
+          "Mainly by individual invention"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "The lecture indicates that culture is often referred to as the ______ of the nation.",
+        "options": [
+          "Brain",
+          "Body",
+          "Soul",
+          "Economy"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 103.96,
+        "end_time": 0.0,
+        "question": "Which of the following is given as an example of what constitutes culture?",
+        "options": [
+          "The weather patterns in a region",
+          "The language you speak and the way you dress",
+          "The geological formation of land",
+          "The universal laws of physics"
+        ],
+        "correct_option": 1
+      }
+    ]
+  },
+  {
+    "start_time": 232.66,
+    "end_time": 0.0,
+    "mcqs": [
+      {
+        "source": "current",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "What concept describes the phenomenon where non-material culture lags behind material culture?",
+        "options": [
+          "Cultural assimilation",
+          "Cultural diffusion",
+          "Cultural lag",
+          "Cultural adaptation"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "Who coined the term 'cultural lag'?",
+        "options": [
+          "Edward Taylor",
+          "William B. Agburn",
+          "Franz Boas",
+          "Max Weber"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "In the context of cultural lag, which aspect of culture tends to change more quickly?",
+        "options": [
+          "Non-material culture",
+          "Traditional beliefs",
+          "Material culture",
+          "Social habits"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "The book in which William B. Agburn discussed cultural lag is titled:",
+        "options": [
+          "Culture and Society",
+          "Social Change with Respect to Culture and Original Nature",
+          "The Evolution of Culture",
+          "Patterns of Culture"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "According to the text, which of the following is an example of material culture?",
+        "options": [
+          "Traditional beliefs",
+          "Customs",
+          "Western technology",
+          "Norms"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "Culture encompasses objects and symbols, the meanings given to them, and what else?",
+        "options": [
+          "Political ideologies",
+          "Norms, values, and beliefs",
+          "Economic theories",
+          "Technological advancements"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "The English word 'culture' is derived from the Latin term 'cult' or 'cultus', meaning:",
+        "options": [
+          "Learning or education",
+          "Growth or development",
+          "Tilling or cultivating or refining and worship",
+          "Society or community"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "Which of the following is considered an achievement of the members of society as a group, reflecting their culture?",
+        "options": [
+          "Individual biological traits",
+          "The language they speak",
+          "Natural geographical features",
+          "Random personal preferences"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "Edward Taylor, a pioneering English anthropologist, described culture as a complex whole that includes knowledge, beliefs, art, law, morals, custom, and any other capabilities and habits acquired by man as a member of:",
+        "options": [
+          "A family unit",
+          "A specific profession",
+          "Society",
+          "An educational institution"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 232.66,
+        "end_time": 0.0,
+        "question": "Which of the following is an example of non-material culture?",
+        "options": [
+          "Household items",
+          "Modes of production",
+          "Art forms",
+          "Dress"
+        ],
+        "correct_option": 2
+      }
+    ]
+  },
+  {
+    "start_time": 378.16,
+    "end_time": 0.0,
+    "mcqs": [
+      {
+        "source": "current",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "How many different elements of culture are discussed in the text?",
+        "options": [
+          "Four",
+          "Five",
+          "Six",
+          "Three"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "Which element of culture refers to the possession of a vast amount of knowledge about the physical and social world?",
+        "options": [
+          "Beliefs",
+          "Values",
+          "Cognitive element",
+          "Language"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "According to the text, which element of culture is responsible for the spiritual fulfillment of needs and wants?",
+        "options": [
+          "Values",
+          "Symbols",
+          "Beliefs",
+          "Language"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "What is defined as the measures of goodness and desirability?",
+        "options": [
+          "Beliefs",
+          "Symbols",
+          "Language",
+          "Values"
+        ],
+        "correct_option": 3
+      },
+      {
+        "source": "current",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "What is considered an entrance of a culture and a source of communication?",
+        "options": [
+          "Symbols",
+          "Language",
+          "Values",
+          "Cognitive element"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "Which of the following is given as an example of a symbol signifying a specific phenomenon?",
+        "options": [
+          "The use of the herb tulasi",
+          "Helping a needy",
+          "Married women keeping Sindoor on their forehead",
+          "The water of Ganga is sacred"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "According to Edward Taylor, culture is described as a complex whole which includes knowledge, beliefs, art, law, morals, custom, and any other capabilities and habits acquired by man as a member of society. This definition is provided by a pioneering English:",
+        "options": [
+          "Sociologist",
+          "Linguist",
+          "Anthropologist",
+          "Philosopher"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "What are the two distinctive components of culture?",
+        "options": [
+          "Cognitive and Symbolic",
+          "Material and Non-material",
+          "Verbal and Non-verbal",
+          "Ancient and Modern"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "The concept of 'cultural lag' refers to the imbalance in the rate and speed of change between which two aspects of culture?",
+        "options": [
+          "Beliefs and Values",
+          "Language and Symbols",
+          "Material and Non-material culture",
+          "Cognitive element and Beliefs"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 378.16,
+        "end_time": 0.0,
+        "question": "The English word 'culture' is derived from a Latin term meaning 'tilling' or 'cultivating' or 'refining and worship'. What is this Latin term?",
+        "options": [
+          "Cultus",
+          "Socius",
+          "Lingua",
+          "Humanitas"
+        ],
+        "correct_option": 0
+      }
+    ]
+  },
+  {
+    "start_time": 622.16,
+    "end_time": 0.0,
+    "mcqs": [
+      {
+        "source": "current",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "Which of the following is NOT listed as a characteristic of culture?",
+        "options": [
+          "Culture is continuous and cumulative.",
+          "Culture is inherited biologically.",
+          "Culture is gratifying.",
+          "Culture is social."
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "Culture is primarily learned through what means?",
+        "options": [
+          "Inherited biologically",
+          "Inborn tendencies",
+          "Socially by man in society",
+          "Instinctive behavior"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "What is considered the 'main vehicle' for transmitting culture from one generation to the next?",
+        "options": [
+          "Genes",
+          "Language",
+          "Physical traits",
+          "Economic wealth"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "current",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "Culture is described as 'continuous and cumulative' because it is:",
+        "options": [
+          "A matter of a month or a year",
+          "Static and unchanging",
+          "The memory of the human race, transmitted across generations",
+          "Inherited only through biological parents"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "Culture is described as gratifying because it:",
+        "options": [
+          "Discourages individual needs",
+          "Only satisfies biological needs",
+          "Provides opportunities and means for satisfaction of needs in society",
+          "Focuses solely on status and fame"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "current",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "According to the lecture, how many different characteristics of culture are there?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "Which of the following is listed as one of the five different elements of culture?",
+        "options": [
+          "Traditions",
+          "Rituals",
+          "Cognitive element",
+          "Laws"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "The use of the herb tulasi as an example of traditional medicine and healing practices is an example of which cultural element?",
+        "options": [
+          "Beliefs",
+          "Symbols",
+          "Cognitive element",
+          "Values"
+        ],
+        "correct_option": 2
+      },
+      {
+        "source": "cumulative",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "What defines values in the context of culture?",
+        "options": [
+          "Biological instincts",
+          "Measures of goodness and desirability",
+          "Inherited family traits",
+          "Individual opinions"
+        ],
+        "correct_option": 1
+      },
+      {
+        "source": "cumulative",
+        "start_time": 622.16,
+        "end_time": 0.0,
+        "question": "What is considered an 'entrance of a culture' and a source of communication?",
+        "options": [
+          "Values",
+          "Symbols",
+          "Beliefs",
+          "Language"
+        ],
+        "correct_option": 3
+      }
+    ]
+  }
+]
